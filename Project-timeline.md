@@ -1,5 +1,6 @@
 Project timeline:
-11/9 start, project ideas
+
+<li>11/9 start, project ideas</li>
 11/13 meet to refine project idea, discuss UI design
 11/14 begin prototyping UI and build database schema
 11/16 pseudocode all files
